@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A local learning demo with a fictional lesson, flashcards, and a quiz.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Quest Learning Engine</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to lesson</a>
+  <header class="masthead">
+    <div class="frame bar">
+      <a class="wordmark" href="#lesson">Quest Learning Engine</a>
+      <p class="points" id="points" aria-live="polite">0 XP</p>
+    </div>
+  </header>
+  <nav class="frame tabs" aria-label="Learning activities">
+    <a href="#lesson">Lesson</a>
+    <a href="#flashcards">Flashcards</a>
+    <a href="#quiz">Quiz</a>
+  </nav>
+  <main class="frame" id="content"></main>
+  <footer class="frame footer">
+    <p>Progress is stored in this browser.</p>
+    <button id="reset" type="button" class="quiet">Reset demo progress</button>
+    <dialog id="reset-dialog">
+      <form method="dialog">
+        <h2>Reset demo progress?</h2>
+        <p>This clears your lesson completion, saved results, and XP.</p>
+        <div class="actions">
+          <button value="cancel" class="quiet" autofocus>Cancel</button>
+          <button value="reset">Reset</button>
+        </div>
+      </form>
+    </dialog>
+  </footer>
+  <noscript>Enable JavaScript to use the lesson and quiz.</noscript>
+</body>
+</html>
